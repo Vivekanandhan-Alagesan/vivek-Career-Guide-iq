@@ -1,0 +1,6 @@
+{
+  "name": "CareerIQ – AI Career Intelligence & Guidance Platform",
+  "description": "An intelligent career counselling and assessment platform evaluating personality, subject knowledge depth, aptitude, skills, and preferences to compute transparent job compatibility scores, career paths, personalized learning roadmaps, and PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
